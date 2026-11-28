@@ -24,7 +24,9 @@ The 6.5.0 development build introduces a redesigned welcome screen.
 | Update apps | **App updates** discovers installed apps and lets you choose which ones can update through WinGet. A manually configured GitHub release source is for review. Local app icons appear when the source is unambiguous. |
 | Convert images | **Image conversion** supports PNG, JPEG, BMP, TIFF, and ordered multi-image PDF. Source files are preserved. Use separate output filenames. |
 | Review device health | **Device health** and **Performance** show recent resource readings and startup entries. The investigation tools cover security, network, storage, system events, USB, and local file search. [Device health](DEVICE-CENTER.md) · [Investigation centers](INVESTIGATION-CENTERS.md) |
-| Find a tool | Press **Ctrl+K**, search by name or task, and press **Enter** to open the selection. |
+| Find a tool | Press **Ctrl+K**, search by name or task, and press **Enter** to open the selection. Use the **Commands** menu to filter by tools or diagnostics. |
+
+Click the **Baseera** name in the expanded sidebar to return to Overview.
 
 File inspection is bounded static analysis. Its findings do not establish that a file is safe. Translation quality and overlay placement depend on the selected model and capture. Protected or full-screen content may be unavailable. TIFF or animated input uses the first frame. [Detailed capability status](ROADMAP.md)
 

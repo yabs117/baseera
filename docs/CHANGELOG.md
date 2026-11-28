@@ -2,6 +2,14 @@
 
 See [GitHub Releases](https://github.com/yabs117/baseera/releases) for published packages, checksums, and older release entries. The notes below record changes by version.
 
+## 6.8.0
+
+- Made Ctrl+K a compact command bar with search scopes and added an Overview shortcut to the Baseera name.
+- Organized Settings into categories and added Simplified Chinese, Traditional Chinese (Taiwan), and Vietnamese, with English as the default for new installations.
+- Redesigned the welcome guide and Smart Repair composer, and added a direct route from model selection to AI service settings.
+
+[Full 6.8.0 notes](RELEASE-6.8.0.md)
+
 ## 0.6.5 Preview
 
 - Added green, graphite, red, and blue palettes with saved light and dark appearance. The sidebar eye plays a short blink on click and respects the Windows animation setting.
